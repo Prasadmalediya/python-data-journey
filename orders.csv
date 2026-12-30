@@ -1,0 +1,17 @@
+order_id,day,section,units,price
+B01,Mon,Poetry,2,150
+B02,Mon,Mystery,1,350
+B03,Tue,poetry ,3,150
+B04,Tue,Travel,1,500
+B05,Wed,Mystery,2,350
+B05,Wed,Mystery,2,350
+B06,Wed,Travel,,500
+B07,Thu,Poetry,4,150
+B08,Thu,Travel,1,500
+B09,Fri,Mystery,1,350
+B10,Fri,Poetry,2,150
+B11,Sat,Travel,3,500
+B12,Sat,Mystery,2,350
+B13,Sun,Poetry,3,150
+B14,Sun,Mystery,2,350
+B15,Sun,Travel,1,500
